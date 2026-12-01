@@ -4347,3 +4347,48 @@ No se encontró ninguna nota con fecha propia de hoy. La cobertura más reciente
 **TNA máxima del día:** 24% — compartida por Banco BICA S.A., Banco CMF S.A., Banco de Comercio, Banco Meridian, Reba Compañía Financiera S.A. y Cocos (sin fuente propia de hoy que indique cambio).
 
 **Comparación con lectura anterior (2026-11-29, máx. 24%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24% vs. 24%). No hubo incremento, por lo que no se emite aviso.
+
+## Lectura: 2026-12-01 (UTC)
+
+**Fuente:** acceso directo a `www.bcra.gob.ar` bloqueado por la política de red de la sesión (`getaddrinfo ENOTFOUND`). WebFetch directo también falló por el mismo bloqueo contra derechadiario.com.ar. Se recurrió a WebSearch (varias consultas) para ubicar coberturas recientes; no se encontró ninguna nota con fecha propia de hoy (martes 01/12/2026).
+
+La cobertura más reciente disponible (relevamiento citado por Elonce del 12/11/2026 y nota de Derecha Diario sobre "noviembre de 2026") confirma que el grupo de punta se mantuvo en **24%–24,25% TNA**, con seis entidades (Banco BICA S.A., Banco CMF S.A., Banco de Comercio, Banco Meridian, Reba Compañía Financiera S.A. y Cocos) empatadas en 24% para plazo fijo tradicional a 30 días. No se encontró ninguna fuente de esta semana que reporte un máximo superior a 24%, ni comunicados del BCRA sobre cambios de tasas.
+
+| Banco | TNA |
+|---|---|
+| Banco BICA S.A. | 24%* |
+| Banco CMF S.A. | 24%* |
+| Banco de Comercio | 24%* |
+| Banco Meridian | 24%* |
+| Reba Compañía Financiera S.A. | 24%* |
+| Cocos | 24%* |
+| Crédito Regional Compañía Financiera S.A. | 24% (no clientes) / 23,75% (clientes)* |
+| Banco Mariva (clientes) | 23,5%* |
+| Banco del Sol | 23%* |
+| Banco Voii S.A. | 23%* |
+| Bibank S.A. | 22,5%* |
+| Banco Mariva (no clientes) | 22,5%* |
+| Banco Provincia (no clientes) | 22%* |
+| Banco Hipotecario (no clientes) | 22%* |
+| Ualá | 22%* |
+| Banco Columbia | 22%* |
+| Banco Provincia (clientes) | 21%* |
+| Banco Macro | 20-21,5%* (fuentes recientes discrepan; sin confirmación individual de hoy) |
+| Banco de la Provincia de Córdoba | 20,75%* |
+| Banco Hipotecario (clientes) | 19,5%* |
+| Banco Nación | 19,25%* |
+| Banco Comafi | 19%* |
+| Banco de Formosa | 19%* |
+| Banco Credicoop | 18,5%* |
+| Banco Galicia | 18,25%* |
+| ICBC | 17,9%* |
+| Banco Santander | 17,5%* |
+| BBVA | 17%* |
+| Banco Ciudad | 17%* |
+| Banco Patagonia | 16%* |
+
+\* No confirmado individualmente por un fragmento con fecha propia de hoy; valor arrastrado de la lectura anterior (2026-11-30), sin indicio de cambio.
+
+**TNA máxima del día:** 24% — compartida por Banco BICA S.A., Banco CMF S.A., Banco de Comercio, Banco Meridian, Reba Compañía Financiera S.A. y Cocos (sin fuente propia de hoy que indique cambio).
+
+**Comparación con lectura anterior (2026-11-30, máx. 24%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24% vs. 24%). No hubo incremento, por lo que no se emite aviso.
