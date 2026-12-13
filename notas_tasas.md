@@ -4887,3 +4887,47 @@ No se encontró ninguna fuente de esta semana que reporte un máximo superior a 
 **TNA máxima del día:** 24% — compartida por Banco BICA S.A., Banco CMF S.A., Banco de Comercio y Banco Meridian (sin fuente propia de hoy, arrastrado de la lectura anterior).
 
 **Comparación con lectura anterior (2026-12-11, máx. 24%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24% vs. 24%). No hubo incremento, por lo que no se emite aviso.
+
+---
+
+## Lectura: 2026-12-13 (UTC)
+
+**Fuente:** acceso directo a `www.bcra.gob.ar` sigue bloqueado por la política de red de la sesión (`getaddrinfo ENOTFOUND`); igual bloqueo para `dolarhoy.com`, `www.cronista.com` y `www.rankia.com.ar` al intentar WebFetch directo. Se recurrió a WebSearch (estándar y extendida). Hoy es domingo 13/12, y no se encontró ninguna nota periodística con fecha propia de hoy que publique la tabla banco por banco (los diarios de finanzas no suelen publicar los fines de semana). Las fuentes más recientes localizadas son del viernes 11-12/12: Rankia/comparador BCRA (10/12), Dolarhoy (11/12) e iProfesional (ranking de diciembre, sin fecha exacta más reciente que el 9/12). Un dato aislado de Dolarhoy (11/12) ubica a "Banco Dino" en 24,15% TNA, pero esto contradice otras dos fuentes de la misma semana (iProUP y Calcularsueldo) que le asignan 20%/22% según cliente/no cliente, por lo que no se toma como confirmado. Ninguna fuente consultada indica un cambio en el techo de 24% TNA. Se mantiene la tabla de la lectura anterior (2026-12-12) sin indicios de variación.
+
+| Banco | TNA |
+|---|---|
+| Banco BICA S.A. | 24%* |
+| Banco CMF S.A. | 24%* |
+| Banco de Comercio | 24%* |
+| Banco Meridian | 24%* |
+| Crédito Regional Compañía Financiera S.A. | 24% (no clientes) / 23,75% (clientes)* |
+| Banco Mariva (no clientes) | 23,75%* |
+| Reba Compañía Financiera S.A. | 23%* |
+| Banco del Sol | 23%* |
+| Banco Voii S.A. | 23%* |
+| Bibank S.A. | 22,75%* |
+| Banco Mariva (clientes) | 22,5%* |
+| Banco Provincia (no clientes) | 22%* |
+| Banco Hipotecario (no clientes) | 22%* |
+| Ualá | 22%* |
+| Banco Columbia | 22%* |
+| Banco Provincia (clientes) | 21%* |
+| Banco Macro | 20%* |
+| Banco de la Provincia de Córdoba | 20,75%* |
+| Banco Hipotecario (clientes) | 19,5%* |
+| Banco Nación | 19,25%* |
+| Banco Comafi | 19%* |
+| Banco de Formosa | 19%* |
+| Banco Credicoop | 18,5%* |
+| Banco Galicia | 18,25%* |
+| ICBC | 17,9%* |
+| Banco Santander | 17,5%* |
+| BBVA | 17%* |
+| Banco Ciudad | 17%* |
+| Banco Patagonia | 16%* |
+
+\* No confirmado individualmente por una fuente con fecha propia de hoy (domingo 13/12, sin publicaciones nuevas); valor arrastrado íntegro de la lectura anterior (2026-12-12), sin indicio de cambio en ninguna fuente consultada.
+
+**TNA máxima del día:** 24% — compartida por Banco BICA S.A., Banco CMF S.A., Banco de Comercio y Banco Meridian (sin fuente propia de hoy, arrastrado de la lectura anterior; dato aislado y contradicho de "Banco Dino" al 24,15% no confirmado).
+
+**Comparación con lectura anterior (2026-12-12, máx. 24%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24% vs. 24%). No hubo incremento, por lo que no se emite aviso.
