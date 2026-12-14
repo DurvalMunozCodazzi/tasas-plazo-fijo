@@ -4931,3 +4931,49 @@ No se encontró ninguna fuente de esta semana que reporte un máximo superior a 
 **TNA máxima del día:** 24% — compartida por Banco BICA S.A., Banco CMF S.A., Banco de Comercio y Banco Meridian (sin fuente propia de hoy, arrastrado de la lectura anterior; dato aislado y contradicho de "Banco Dino" al 24,15% no confirmado).
 
 **Comparación con lectura anterior (2026-12-12, máx. 24%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24% vs. 24%). No hubo incremento, por lo que no se emite aviso.
+
+
+---
+
+## Lectura: 2026-12-14 (UTC)
+
+**Fuente:** acceso directo a `www.bcra.gob.ar` sigue bloqueado por la política de red de la sesión (`getaddrinfo ENOTFOUND`); mismo bloqueo para `eldoce.tv` e `infobae.com` al intentar WebFetch directo. Se recurrió a WebSearch (estándar y extendida). Hoy es lunes 14/12 y sí se encontraron notas con fecha propia de hoy: El Doce e Infobae (ambas 14/12) publican que Banco de Comercio S.A. pasó a liderar el ranking con 24,15% TNA, por encima del 24% que venía siendo el techo compartido por varios bancos chicos desde el 10/12. El Economista (relevamiento de diciembre) corrobora el 24,15% para Banco de Comercio (e iguala a Banco Dino en esa cifra), con Bica, CMF y Meridian en 24%. Los bancos grandes no tienen nota propia de hoy; se mantienen los valores de la lectura del 11/12 (última fecha con tabla completa confirmada), sin indicios de cambio.
+
+| Banco | TNA |
+|---|---|
+| Banco de Comercio | 24,15% |
+| Banco Dino | 24,15% |
+| Banco BICA S.A. | 24% |
+| Banco CMF S.A. | 24% |
+| Banco Meridian | 24% |
+| Banco Mariva (no clientes) | 23,75%* |
+| Reba Compañía Financiera S.A. | 23%* |
+| Banco del Sol | 23%* |
+| Banco Voii S.A. | 23%* |
+| Bibank S.A. | 22,75%* |
+| Banco Mariva (clientes) | 22,5%* |
+| Banco Provincia (no clientes) | 22%* |
+| Banco Hipotecario (no clientes) | 22%* |
+| Ualá | 22%* |
+| Banco Columbia | 22%* |
+| Bancor (Córdoba) | 21,5% |
+| Banco Provincia (clientes) | 21%* |
+| Banco Macro | 20%* |
+| Banco de la Provincia de Córdoba | 20,75%* |
+| Banco Hipotecario (clientes) | 19,5%* |
+| Banco Nación | 19,25%* |
+| Banco Comafi | 19%* |
+| Banco de Formosa | 19%* |
+| Banco Credicoop | 18,5%* |
+| Banco Galicia | 18,25%* |
+| ICBC | 17,9%* |
+| Banco Santander | 17,5%* |
+| BBVA | 17%* |
+| Banco Ciudad | 17%* |
+| Banco Patagonia | 16% |
+
+\* No confirmado individualmente por una fuente con fecha propia de hoy (14/12); valor arrastrado de la lectura anterior (2026-12-11, última con tabla completa) o de notas de días previos, sin indicio de cambio. Los valores sin asterisco están respaldados por una nota fechada hoy (El Doce, Infobae) o por El Economista (relevamiento de diciembre, sin fecha exacta pero consistente con las notas de hoy).
+
+**TNA máxima del día:** 24,15% — Banco de Comercio S.A. (empatado con Banco Dino según El Economista), confirmado por El Doce e Infobae (ambas notas del 14/12).
+
+**Comparación con lectura anterior (2026-12-13, máx. 24%):** 🔺 INCREMENTO. La TNA máxima del día (24,15%) es mayor a la de la lectura anterior (24%). Banco de Comercio S.A. pasa a ofrecer la mejor tasa del mercado.
