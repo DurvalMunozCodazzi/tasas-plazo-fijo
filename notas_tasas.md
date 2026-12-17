@@ -5069,3 +5069,48 @@ No se encontró ninguna fuente de esta semana que reporte un máximo superior a 
 **TNA máxima del día:** 24,15% — Banco de Comercio S.A. (empatado con Banco Dino según notas de días previos, sin fuente propia de hoy para ninguno de los dos).
 
 **Comparación con lectura anterior (2026-12-15, máx. 24,15%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,15% vs. 24,15%). No hubo incremento, por lo que no se emite aviso.
+
+---
+
+## Lectura: 2026-12-17 (UTC)
+
+**Fuente:** acceso directo a `www.bcra.gob.ar` sigue bloqueado por la política de red de la sesión (`getaddrinfo ENOTFOUND`); mismo bloqueo para `www.mdzol.com`. Se recurrió a WebSearch (estándar y extendida). Hoy es jueves 17/12 y se encontró una nota con fecha propia de hoy: MDZ Online informa que el Banco Nación subió la TNA del plazo fijo electrónico (online) a 30 días al 20,25% (la modalidad presencial pasó del 15,50% al 16%). No se encontró ningún ranking completo fechado hoy ni ninguna fuente que reporte una TNA superior a 24,15% para ningún banco. Por lo tanto, se actualiza Banco Nación y se mantienen los demás valores de la lectura anterior (2026-12-16).
+
+| Banco | TNA |
+|---|---|
+| Banco de Comercio | 24,15%* |
+| Banco Dino | 24,15%* |
+| Banco BICA S.A. | 24%* |
+| Banco CMF S.A. | 24%* |
+| Banco Mariva | 24%* |
+| Banco Meridian | 24%* |
+| Banco del Sol | 23%* |
+| Banco Voii S.A. | 23%* |
+| Reba Compañía Financiera S.A. | 23%* |
+| Bibank S.A. | 22,75%* |
+| Banco Mariva (clientes) | 22,5%* |
+| Banco Provincia (no clientes) | 22%* |
+| Banco Hipotecario (no clientes) | 22%* |
+| Ualá | 22%* |
+| Banco Columbia | 22%* |
+| Bancor (Córdoba) | 21,5%* |
+| Banco Provincia (clientes) | 21%* |
+| Banco de la Provincia de Córdoba | 20,75%* |
+| Banco Nación | 20,25% |
+| Banco Macro | 20,25%* |
+| Banco Credicoop | 20%* |
+| Banco Hipotecario (clientes) | 19,5%* |
+| Banco Comafi | 19%* |
+| Banco de Formosa | 19%* |
+| Banco Galicia | 18,25%* |
+| ICBC | 17,9%* |
+| Banco Santander | 17,5%* |
+| BBVA | 17%* |
+| Banco Ciudad | 17%* |
+| Banco Patagonia | 16%* |
+
+\* No se encontró ninguna nota periodística con fecha propia de hoy (17/12) para este banco; valor arrastrado de la lectura anterior (2026-12-16) sin indicio de cambio. Banco Nación, sin asterisco, está respaldado por una nota de MDZ Online fechada hoy (17/12).
+
+**TNA máxima del día:** 24,15% — Banco de Comercio S.A. (empatado con Banco Dino según notas de días previos, sin fuente propia de hoy para ninguno de los dos).
+
+**Comparación con lectura anterior (2026-12-16, máx. 24,15%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,15% vs. 24,15%). No hubo incremento, por lo que no se emite aviso.
