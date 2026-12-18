@@ -5114,3 +5114,48 @@ No se encontró ninguna fuente de esta semana que reporte un máximo superior a 
 **TNA máxima del día:** 24,15% — Banco de Comercio S.A. (empatado con Banco Dino según notas de días previos, sin fuente propia de hoy para ninguno de los dos).
 
 **Comparación con lectura anterior (2026-12-16, máx. 24,15%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,15% vs. 24,15%). No hubo incremento, por lo que no se emite aviso.
+
+---
+
+## Lectura: 2026-12-18 (UTC)
+
+**Fuente:** acceso directo a `www.bcra.gob.ar` sigue bloqueado por la política de red de la sesión (`getaddrinfo ENOTFOUND`); igual bloqueo para `veredicta.com.ar` y `dolarhoy.com`. Se recurrió a WebSearch (estándar y extendida). No se encontró ningún ranking completo ni nota periodística con fecha propia de hoy (jueves 18/12). Los relevamientos más recientes ubicables son del 10 al 14/12, que siguen mostrando a Banco de Comercio (y Banco Dino) como líder con 24,15% TNA, sin ningún banco por encima de ese valor. Una nota de iProUP (sin fecha exacta) menciona subas puntuales ya reflejadas en lecturas previas (Santander, Macro, ICBC) pero ninguna que supere el máximo vigente. Por lo tanto, se mantienen sin cambios todos los valores de la lectura anterior (2026-12-17).
+
+| Banco | TNA |
+|---|---|
+| Banco de Comercio | 24,15%* |
+| Banco Dino | 24,15%* |
+| Banco BICA S.A. | 24%* |
+| Banco CMF S.A. | 24%* |
+| Banco Mariva | 24%* |
+| Banco Meridian | 24%* |
+| Banco del Sol | 23%* |
+| Banco Voii S.A. | 23%* |
+| Reba Compañía Financiera S.A. | 23%* |
+| Bibank S.A. | 22,75%* |
+| Banco Mariva (clientes) | 22,5%* |
+| Banco Provincia (no clientes) | 22%* |
+| Banco Hipotecario (no clientes) | 22%* |
+| Ualá | 22%* |
+| Banco Columbia | 22%* |
+| Bancor (Córdoba) | 21,5%* |
+| Banco Provincia (clientes) | 21%* |
+| Banco de la Provincia de Córdoba | 20,75%* |
+| Banco Nación | 20,25%* |
+| Banco Macro | 20,25%* |
+| Banco Credicoop | 20%* |
+| Banco Hipotecario (clientes) | 19,5%* |
+| Banco Comafi | 19%* |
+| Banco de Formosa | 19%* |
+| Banco Galicia | 18,25%* |
+| ICBC | 17,9%* |
+| Banco Santander | 17,5%* |
+| BBVA | 17%* |
+| Banco Ciudad | 17%* |
+| Banco Patagonia | 16%* |
+
+\* No se encontró ninguna nota periodística con fecha propia de hoy (18/12) para este banco; valor arrastrado de la lectura anterior (2026-12-17) sin indicio de cambio.
+
+**TNA máxima del día:** 24,15% — Banco de Comercio S.A. (empatado con Banco Dino según notas de días previos, sin fuente propia de hoy para ninguno de los dos).
+
+**Comparación con lectura anterior (2026-12-17, máx. 24,15%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,15% vs. 24,15%). No hubo incremento, por lo que no se emite aviso.
