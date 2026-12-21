@@ -5249,3 +5249,48 @@ No se encontró ninguna fuente de esta semana que reporte un máximo superior a 
 **TNA máxima del día:** 24,15% — Banco de Comercio S.A. (empatado con Banco Dino según notas de días previos, sin fuente propia de hoy para ninguno de los dos).
 
 **Comparación con lectura anterior (2026-12-19, máx. 24,15%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,15% vs. 24,15%). No hubo incremento, por lo que no se emite aviso.
+
+---
+
+## Lectura: 2026-12-21 (UTC)
+
+**Fuente:** acceso directo a `www.bcra.gob.ar` sigue bloqueado por la política de red de la sesión (`getaddrinfo ENOTFOUND`); igual bloqueo para `eleconomista.com.ar`, `www.mdzol.com`, `www.infobae.com` y otros medios (WebFetch no puede salir de la lista de hosts permitidos de esta sesión). Se recurrió a WebSearch (estándar y extendida), que sí encontró notas con fecha propia de hoy, lunes 21/12: MDZ Online, Infobae y El Destape publicaron tablas de tasas fechadas 21/12/2026.
+
+| Banco | TNA |
+|---|---|
+| Banco de Comercio | 24,15% |
+| Banco Voii S.A. | 23%* |
+| Banco Dino | 22% |
+| Banco Hipotecario (no clientes) | 22% |
+| Banco Provincia (no clientes) | 22%* |
+| Banco BICA S.A. | 24%* |
+| Banco CMF S.A. | 24%* |
+| Banco Mariva | 24%* |
+| Banco Meridian | 24%* |
+| Banco del Sol | 23%* |
+| Reba Compañía Financiera S.A. | 23%* |
+| Bibank S.A. | 22,75%* |
+| Banco Mariva (clientes) | 22,5%* |
+| Ualá | 22%* |
+| Banco Columbia | 22%* |
+| Bancor (Córdoba) | 21,5%* |
+| Banco Provincia (clientes) | 21% |
+| Banco de la Provincia de Córdoba | 20,75%* |
+| Banco Nación | 20,25% |
+| Banco Macro | 20,25% |
+| Banco Credicoop | 20% |
+| Banco Hipotecario (clientes) | 19,5%* |
+| Banco Santander | 18,5% |
+| ICBC | 18,45% |
+| Banco Galicia | 18,25% |
+| Banco Comafi | 19%* |
+| Banco de Formosa | 19%* |
+| BBVA | 17% |
+| Banco Ciudad | 17% |
+| Banco Patagonia | 16% |
+
+\* No se encontró una nota con fecha propia de hoy (21/12) para este banco; valor arrastrado de la lectura anterior sin indicio de cambio. Nota: hay cierta inconsistencia entre fuentes del día para Banco Dino y Banco Provincia según se trate de clientes o no clientes del banco.
+
+**TNA máxima del día:** 24,15% — Banco de Comercio (fuente propia de hoy: MDZ Online e Infobae, 21/12/2026).
+
+**Comparación con lectura anterior (2026-12-20, máx. 24,15%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,15% vs. 24,15%, ambas de Banco de Comercio). No hubo incremento, por lo que no se emite aviso.
