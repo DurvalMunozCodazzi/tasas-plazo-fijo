@@ -5294,3 +5294,48 @@ No se encontró ninguna fuente de esta semana que reporte un máximo superior a 
 **TNA máxima del día:** 24,15% — Banco de Comercio (fuente propia de hoy: MDZ Online e Infobae, 21/12/2026).
 
 **Comparación con lectura anterior (2026-12-20, máx. 24,15%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,15% vs. 24,15%, ambas de Banco de Comercio). No hubo incremento, por lo que no se emite aviso.
+
+---
+
+## Lectura: 2026-12-22 (UTC)
+
+**Fuente:** acceso directo a `www.bcra.gob.ar` sigue bloqueado por la política de red de la sesión (`getaddrinfo ENOTFOUND`); igual bloqueo para `dolarhoy.com`, `www.mdzol.com`/`mdzol.com` y `www.diariomendoza.com.ar` (WebFetch no puede salir de la lista de hosts permitidos de esta sesión). Se recurrió a WebSearch (estándar y extendida). El artículo con fecha propia de hoy, martes 22/12/2026, es de MDZ Online ("Plazo fijo: cuánto se gana con $1 millón en cada banco a 30 días") y su réplica en Diario Mendoza, ambos citando el comparador del BCRA.
+
+| Banco | TNA |
+|---|---|
+| Banco Meridian | 24,25% |
+| Banco de Comercio | 24,15%* |
+| Banco BICA S.A. | 24%* |
+| Banco CMF S.A. | 24%* |
+| Banco Mariva | 24%* |
+| Banco Voii S.A. | 23%* |
+| Banco del Sol | 23%* |
+| Reba Compañía Financiera S.A. | 23%* |
+| Bibank S.A. | 22,75%* |
+| Banco Mariva (clientes) | 22,5%* |
+| Banco Dino | 22%* |
+| Banco Hipotecario (no clientes) | 22%* |
+| Banco Provincia (no clientes) | 22%* |
+| Ualá | 22%* |
+| Banco Columbia | 22%* |
+| Bancor (Córdoba) | 21,5%* |
+| Banco Provincia (clientes) | 21% |
+| Banco de la Provincia de Córdoba | 20,75%* |
+| Banco Nación | 20,25% |
+| Banco Macro | 20,25% |
+| Banco Credicoop | 20% |
+| Banco Hipotecario (clientes) | 19,5%* |
+| Banco Comafi | 19%* |
+| Banco de Formosa | 19%* |
+| Banco Santander | 18,5% |
+| ICBC | 18,45%* |
+| Banco Galicia | 18,25%* |
+| BBVA | 17% |
+| Banco Ciudad | 17% |
+| Banco Patagonia | 16% |
+
+\* No se encontró una nota con fecha propia de hoy (22/12) para este banco; valor arrastrado de la lectura anterior (2026-12-21) sin indicio de cambio. El valor de Banco Meridian (24,25%) proviene explícitamente del artículo de hoy de MDZ Online, que a su vez lo atribuye a un alza detectada en el relevamiento del 21/12 (subió desde 24%); no hay una fuente de fecha 20/12 o anterior que confirme 24% para este banco, por lo que la cifra previa de Meridian en esta bitácora (24%) estaba igualmente marcada como arrastrada.
+
+**TNA máxima del día:** 24,25% — Banco Meridian (fuente propia de hoy: MDZ Online / Diario Mendoza, 22/12/2026).
+
+**Comparación con lectura anterior (2026-12-21, máx. 24,15%):** 🔺 INCREMENTO. La TNA máxima del día (24,25%, Banco Meridian) es mayor a la de la lectura anterior (24,15%, Banco de Comercio). Aviso: la mejor tasa de plazo fijo hoy la ofrece **Banco Meridian, con una TNA de 24,25%**.
