@@ -5382,3 +5382,46 @@ No se encontró ninguna fuente de esta semana que reporte un máximo superior a 
 **TNA máxima del día:** 24,25% — Banco Meridian (fuente propia de hoy: MDZ Online, 23/12/2026).
 
 **Comparación con lectura anterior (2026-12-22, máx. 24,25%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,25% vs. 24,25%, ambas de Banco Meridian). No hubo incremento, por lo que no se emite aviso. Dato relevante aunque no afecta el máximo: Banco Macro subió fuerte su tasa, de 20,25% a 23%.
+
+## Lectura: 2026-12-24 (UTC)
+
+**Fuente:** acceso directo a `www.bcra.gob.ar` sigue bloqueado por la política de red de la sesión (`getaddrinfo ENOTFOUND`); igual bloqueo para `www.mdzol.com` y `www.ambito.com` (WebFetch no puede salir de la lista de hosts permitidos de esta sesión; se intentó solicitar la ampliación de red vía `update_environment`, pero fue rechazada por tratarse de una corrida automática sin un humano presente para aprobarla). Se recurrió a WebSearch (estándar y extendida). El artículo con fecha propia de hoy, jueves 24/12/2026, es de MDZ Online ("Plazo fijo: cuánto hay que invertir para ganar $100.000 en 30 días"), que cubre los diez bancos de mayor volumen de depósitos del país citando datos del BCRA. Se complementó con la lectura anterior (2026-12-23) para los bancos chicos sin nota propia de hoy.
+
+| Banco | TNA |
+|---|---|
+| Banco Meridian | 24,25%* |
+| Banco de Comercio | 24,15%* |
+| Banco BICA S.A. | 24%* |
+| Banco CMF S.A. | 24%* |
+| Banco Mariva | 24%* |
+| Banco Voii S.A. | 23%* |
+| Banco del Sol | 23%* |
+| Reba Compañía Financiera S.A. | 23%* |
+| Banco Macro | 23% |
+| Bibank S.A. | 22,75%* |
+| Banco Mariva (clientes) | 22,5%* |
+| Banco Dino | 22%* |
+| Banco Hipotecario (no clientes) | 22%* |
+| Banco Provincia (no clientes) | 22%* |
+| Ualá | 22%* |
+| Banco Columbia | 22%* |
+| Bancor (Córdoba) | 21,5%* |
+| Banco Provincia (clientes) | 21% |
+| Banco de la Provincia de Córdoba | 20,75%* |
+| Banco Nación | 20,25% |
+| Banco Credicoop | 20% |
+| Banco Hipotecario (clientes) | 19,5%* |
+| ICBC | 19,1% |
+| Banco Comafi | 19%* |
+| Banco de Formosa | 19%* |
+| Banco Santander | 18,5% |
+| Banco Galicia | 18,25% |
+| BBVA | 17% |
+| Banco Ciudad | 17% |
+| Banco Patagonia | 16% |
+
+\* No se encontró una nota con fecha propia de hoy (24/12) para este banco; valor arrastrado de la lectura anterior (2026-12-23) sin indicio de cambio. Confirmados por la nota de MDZ Online fechada hoy 24/12/2026: Banco Macro (23%), Banco Provincia clientes (21%), Banco Nación (20,25%), Banco Credicoop (20%), ICBC (19,1%, subió desde 18,45%), Banco Santander (18,5%), Banco Galicia (18,25%), BBVA (17%), Banco Ciudad (17%) y Banco Patagonia (16%). Ninguno de estos cambios afecta a la TNA máxima del día, que sigue en manos de bancos chicos sin nota propia de hoy.
+
+**TNA máxima del día:** 24,25% — Banco Meridian (valor arrastrado de la lectura anterior del 23/12/2026; sin nota propia de hoy que lo confirme o lo modifique).
+
+**Comparación con lectura anterior (2026-12-23, máx. 24,25%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,25% vs. 24,25%, ambas de Banco Meridian). No hubo incremento, por lo que no se emite aviso.
