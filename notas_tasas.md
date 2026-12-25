@@ -5425,3 +5425,46 @@ No se encontró ninguna fuente de esta semana que reporte un máximo superior a 
 **TNA máxima del día:** 24,25% — Banco Meridian (valor arrastrado de la lectura anterior del 23/12/2026; sin nota propia de hoy que lo confirme o lo modifique).
 
 **Comparación con lectura anterior (2026-12-23, máx. 24,25%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,25% vs. 24,25%, ambas de Banco Meridian). No hubo incremento, por lo que no se emite aviso.
+
+## Lectura: 2026-12-25 (UTC)
+
+**Fuente:** acceso directo a `www.bcra.gob.ar` sigue bloqueado por la política de red de la sesión (`getaddrinfo ENOTFOUND`); igual bloqueo para `www.mdzol.com`, `www.rankia.com.ar` y otros medios (WebFetch no puede salir de la lista de hosts permitidos de esta sesión). Se recurrió a WebSearch (estándar y extendida). Hoy, 25/12/2026, es feriado bancario en Argentina (Navidad), por lo que no hay actualización nueva del comparador del BCRA ni notas con cifras propias de hoy más allá de un artículo de MDZ Online fechado hoy ("Plazo fijo: cuánto rinden $3 millones a 30 días, banco por banco"), que cubre solo los diez bancos de mayor volumen de depósitos y repite exactamente las mismas tasas que el 24/12 (Banco Macro 23%, Banco Provincia 21%, Banco Nación 20,25%, Banco Credicoop 20%, ICBC 19,1%, Banco Santander 18,5%, Banco Galicia 18,25%, BBVA 17%, Banco Ciudad 17%, Banco Patagonia 16%), sin mencionar cambios. No se encontró ninguna fuente que indique una baja o una suba en Banco Meridian ni en el resto de los bancos chicos; se mantiene el valor de la lectura anterior (2026-12-24) para toda la tabla.
+
+| Banco | TNA |
+|---|---|
+| Banco Meridian | 24,25%* |
+| Banco de Comercio | 24,15%* |
+| Banco BICA S.A. | 24%* |
+| Banco CMF S.A. | 24%* |
+| Banco Mariva | 24%* |
+| Banco Voii S.A. | 23%* |
+| Banco del Sol | 23%* |
+| Reba Compañía Financiera S.A. | 23%* |
+| Banco Macro | 23%* |
+| Bibank S.A. | 22,75%* |
+| Banco Mariva (clientes) | 22,5%* |
+| Banco Dino | 22%* |
+| Banco Hipotecario (no clientes) | 22%* |
+| Banco Provincia (no clientes) | 22%* |
+| Ualá | 22%* |
+| Banco Columbia | 22%* |
+| Bancor (Córdoba) | 21,5%* |
+| Banco Provincia (clientes) | 21%* |
+| Banco de la Provincia de Córdoba | 20,75%* |
+| Banco Nación | 20,25%* |
+| Banco Credicoop | 20%* |
+| Banco Hipotecario (clientes) | 19,5%* |
+| ICBC | 19,1%* |
+| Banco Comafi | 19%* |
+| Banco de Formosa | 19%* |
+| Banco Santander | 18,5%* |
+| Banco Galicia | 18,25%* |
+| BBVA | 17%* |
+| Banco Ciudad | 17%* |
+| Banco Patagonia | 16%* |
+
+\* No se encontró ninguna nota con fecha propia de hoy (25/12, feriado bancario) con cifras distintas; toda la tabla queda arrastrada de la lectura anterior (2026-12-24). El artículo de MDZ Online fechado hoy confirma sin cambios las cifras de los diez bancos grandes (Macro, Provincia, Nación, Credicoop, ICBC, Santander, Galicia, BBVA, Ciudad, Patagonia); no hay nota propia de hoy para los bancos chicos (Meridian, de Comercio, BICA, CMF, Mariva, Voii, del Sol, Reba, etc.).
+
+**TNA máxima del día:** 24,25% — Banco Meridian (valor arrastrado de la lectura anterior del 24/12/2026; sin nota propia de hoy que lo confirme o lo modifique, por tratarse de un feriado bancario).
+
+**Comparación con lectura anterior (2026-12-24, máx. 24,25%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,25% vs. 24,25%, ambas de Banco Meridian). No hubo incremento, por lo que no se emite aviso.
