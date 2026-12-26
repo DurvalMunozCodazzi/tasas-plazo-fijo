@@ -5468,3 +5468,46 @@ No se encontró ninguna fuente de esta semana que reporte un máximo superior a 
 **TNA máxima del día:** 24,25% — Banco Meridian (valor arrastrado de la lectura anterior del 24/12/2026; sin nota propia de hoy que lo confirme o lo modifique, por tratarse de un feriado bancario).
 
 **Comparación con lectura anterior (2026-12-24, máx. 24,25%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,25% vs. 24,25%, ambas de Banco Meridian). No hubo incremento, por lo que no se emite aviso.
+
+## Lectura: 2026-12-26 (UTC)
+
+**Fuente:** acceso directo a `www.bcra.gob.ar` sigue bloqueado por la política de red de la sesión (`getaddrinfo ENOTFOUND`). Se recurrió a WebSearch (estándar y extendida). Hoy, 26/12/2026, es sábado (día no hábil bancario), por lo que no hay actualización nueva del comparador del BCRA ni notas de medios con cifras propias de hoy; las búsquedas solo devolvieron artículos de días previos (21 al 24/12). No se encontró ninguna fuente que indique una baja o una suba en Banco Meridian ni en el resto de los bancos. Se mantiene el valor de la lectura anterior (2026-12-25) para toda la tabla.
+
+| Banco | TNA |
+|---|---|
+| Banco Meridian | 24,25%* |
+| Banco de Comercio | 24,15%* |
+| Banco BICA S.A. | 24%* |
+| Banco CMF S.A. | 24%* |
+| Banco Mariva | 24%* |
+| Banco Voii S.A. | 23%* |
+| Banco del Sol | 23%* |
+| Reba Compañía Financiera S.A. | 23%* |
+| Banco Macro | 23%* |
+| Bibank S.A. | 22,75%* |
+| Banco Mariva (clientes) | 22,5%* |
+| Banco Dino | 22%* |
+| Banco Hipotecario (no clientes) | 22%* |
+| Banco Provincia (no clientes) | 22%* |
+| Ualá | 22%* |
+| Banco Columbia | 22%* |
+| Bancor (Córdoba) | 21,5%* |
+| Banco Provincia (clientes) | 21%* |
+| Banco de la Provincia de Córdoba | 20,75%* |
+| Banco Nación | 20,25%* |
+| Banco Credicoop | 20%* |
+| Banco Hipotecario (clientes) | 19,5%* |
+| ICBC | 19,1%* |
+| Banco Comafi | 19%* |
+| Banco de Formosa | 19%* |
+| Banco Santander | 18,5%* |
+| Banco Galicia | 18,25%* |
+| BBVA | 17%* |
+| Banco Ciudad | 17%* |
+| Banco Patagonia | 16%* |
+
+\* No se encontró ninguna nota con fecha propia de hoy (26/12, sábado) con cifras distintas; toda la tabla queda arrastrada de la lectura anterior (2026-12-25).
+
+**TNA máxima del día:** 24,25% — Banco Meridian (valor arrastrado de la lectura anterior del 25/12/2026; sin nota propia de hoy que lo confirme o lo modifique, por tratarse de un día no hábil).
+
+**Comparación con lectura anterior (2026-12-25, máx. 24,25%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,25% vs. 24,25%, ambas de Banco Meridian). No hubo incremento, por lo que no se emite aviso.
