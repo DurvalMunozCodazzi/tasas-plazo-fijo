@@ -5642,3 +5642,46 @@ Nota: Banco Macro bajó de 23% (lectura anterior) a 21,25% hoy; Banco Galicia su
 **TNA máxima del día:** 24,25% — Banco Meridian y Banco de Comercio (empatados), confirmado por fuentes con fecha propia de hoy.
 
 **Comparación con lectura anterior (2026-12-28, máx. 24,25%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,25% vs. 24,25%). No hubo incremento, por lo que no se emite aviso.
+
+## Lectura: 2026-12-30 (UTC)
+
+**Fuente:** acceso directo a `www.bcra.gob.ar` sigue bloqueado por la política de red de la sesión (`getaddrinfo ENOTFOUND`), al igual que `www.lanacion.com.ar` (mismo error). Se recurrió a WebSearch (estándar y extendida). Hoy, 30/12/2026, es miércoles (día hábil bancario), pero no se encontró ninguna nota de medios con fecha propia de hoy (La Nación, Ámbito, MDZ, Cronista, Examedia) que publique la tabla banco por banco de hoy; la más reciente con cifras propias sigue siendo la del 29/12/2026 (La Nación / MDZ / Examedia). No se encontró ninguna fuente que indique una baja o una suba respecto de esa lectura. Se mantiene el valor de la lectura anterior (2026-12-29) para toda la tabla.
+
+| Banco | TNA |
+|---|---|
+| Banco Meridian | 24,25%* |
+| Banco de Comercio | 24,25%* |
+| Banco BICA S.A. | 24%* |
+| Banco CMF S.A. | 24%* |
+| Banco Mariva | 24%* |
+| Banco Voii S.A. | 23%* |
+| Banco del Sol | 23%* |
+| Reba Compañía Financiera S.A. | 23%* |
+| Bibank S.A. | 22,75%* |
+| Banco Mariva (clientes) | 22,5%* |
+| Banco Dino | 22%* |
+| Banco Hipotecario (no clientes) | 22%* |
+| Banco Provincia (no clientes) | 22%* |
+| Ualá | 22%* |
+| Banco Columbia | 22%* |
+| Bancor (Córdoba) | 21,5%* |
+| Banco Macro | 21,25%* |
+| Banco Provincia (clientes) | 21%* |
+| Banco de la Provincia de Córdoba | 20,75%* |
+| Banco Nación | 20,25%* |
+| Banco Credicoop | 20%* |
+| Banco Hipotecario (clientes) | 19,5%* |
+| ICBC | 19,1%* |
+| Banco Comafi | 19%* |
+| Banco de Formosa | 19%* |
+| Banco Galicia | 19,25%* |
+| Banco Santander | 18,5%* |
+| Banco Ciudad | 17%* |
+| BBVA | 17%* |
+| Banco Patagonia | 16%* |
+
+\* No se encontró ninguna nota con fecha propia de hoy (30/12, miércoles) con cifras distintas; toda la tabla queda arrastrada de la lectura anterior (2026-12-29).
+
+**TNA máxima del día:** 24,25% — Banco Meridian y Banco de Comercio (empatados, valor arrastrado de la lectura anterior del 29/12/2026; sin nota propia de hoy que lo confirme o lo modifique).
+
+**Comparación con lectura anterior (2026-12-29, máx. 24,25%):** ➡️ SIN CAMBIOS. La TNA máxima del día es igual a la de la lectura anterior (24,25% vs. 24,25%). No hubo incremento, por lo que no se emite aviso.
